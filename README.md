@@ -1,66 +1,101 @@
-# 👐 Gesture Communicator
+# ✨ Gesture Communicator
 
-A real-time ASL (A–Z) gesture recognition system built using a CNN, OpenCV, and a simple Python GUI.  
-The model predicts hand gestures from a webcam feed and displays the recognized character.
+A real-time hand gesture and ASL alphabet recognition system built using **Deep Learning**, **MediaPipe**, and **Computer Vision**.  
+The project converts hand gestures into text and speech through a clean and interactive **Tkinter GUI**.
 
 ---
 
 ## 🚀 Features
-- CNN trained on ASL A–Z gestures  
-- ~96% validation accuracy  
-- Real-time webcam detection  
-- Clean Tkinter GUI  
-- Lightweight preprocessing pipeline  
+
+- **A–Z Alphabet Recognition** using a custom-trained CNN model  
+- **Custom Gesture Recognition** (hello, yes, no, stop, please, thank you, help) using MediaPipe hand landmarks  
+- **Hybrid Prediction System** combining CNN + ML landmark classifier  
+- **Real-Time Webcam Detection** using OpenCV  
+- **Text-to-Speech Output** using pyttsx3  
+- **Simple and Clean GUI** for gesture translation  
+
+---
+
+## 🛠️ Tech Stack
+
+- **Python**
+- **TensorFlow / Keras**
+- **MediaPipe**
+- **OpenCV**
+- **Scikit-learn**
+- **NumPy**
+- **Tkinter**
+- **pyttsx3**
 
 ---
 
 ## 📂 Project Structure
+
+```
 Gesture-Communicator/
-│── dataset/ # A–Z folders (not included in repo)
-│── models/ # Saved model (asl_model.h5)
-│── src/
-│ ├── train_model.py
-│ └── preprocess.py
-│── app/
-│ ├── gui.py
-│ └── webcam_recognition.py
-│── requirements.txt
-│── README.md
+│
+├── app/
+│   ├── gui.py
+│   ├── webcam_recognition.py
+│
+├── src/
+│   ├── preprocess.py
+│   ├── train_model.py
+│
+├── models/
+│   ├── asl_model.h5
+│
+├── gesture_model.pkl
+├── gesture_predictor.py
+├── capture_landmarks.py
+├── train_gesture_classifier.py
+├── test_gesture_predict.py
+├── test_mediapipe.py
+├── dataset_reduce.py
+├── requirements.txt
+└── README.md
+```
 
 ---
 
-## 🧠 Tech Stack
-Python, TensorFlow, OpenCV, NumPy, Tkinter
+## ▶️ How to Run
 
----
-
-## 🛠 Setup
-1️⃣ Install dependencies  
+1. Install dependencies:
+```bash
 pip install -r requirements.txt
+```
 
-2️⃣ Add ASL A–Z dataset to:
-Gesture-Communicator/dataset/
-
-3️⃣ (Optional) Train the model  
-cd src
-python train_model.py
-
----
-
-## 🎥 Run Real-Time Detection
-cd app
-python webcam_recognition.py
-
-Press **q** to exit webcam.
-
----
-
-## 🖥️ Run GUI
+2. Start the GUI:
+```bash
 cd app
 python gui.py
+```
+
+Your webcam will open and start recognizing gestures in real time.
 
 ---
 
-## 📧 Contact
-GitHub: Bhavyasri-kovi
+## 🎯 What This Project Demonstrates
+
+- End-to-end ML pipeline  
+- Deep learning model training  
+- Real-time computer vision  
+- Hand landmark-based gesture classification  
+- GUI application development  
+- Integration of CV + ML + speech synthesis  
+
+---
+
+## 🔮 Future Improvements
+
+- Support for dynamic (moving) gestures  
+- Sentence formation  
+- Multi-hand recognition  
+- On-screen keyboard integration  
+
+---
+
+## 👩‍💻 About the Project
+
+This project is built to explore practical applications of machine learning in accessibility, combining computer vision, deep learning, and GUI development to translate hand gestures into meaningful communication.
 
