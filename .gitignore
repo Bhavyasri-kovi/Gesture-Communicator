@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# Model checkpoints (optional)
+*.ckpt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dataset folders (do NOT upload large datasets)
+dataset/
+gesture_data/
+
+# Temporary files
+*.tmp
+*.log
+
+# VS Code settings
+.vscode/
